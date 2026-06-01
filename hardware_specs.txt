@@ -1,0 +1,1 @@
+Tested on: Windows 10 Pro, Intel Core i5, Dell Latitude Environment.
