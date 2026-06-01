@@ -1,0 +1,4 @@
+Simulation Logic (SimPy Framework):
+- Patients with Psoriasis positive flag are assigned Priority 1 (High).
+- Normal screening cases are assigned Priority 2 (Standard).
+- Multi-server resource queuing models real-world hospital stress testing.
