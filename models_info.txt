@@ -1,0 +1,4 @@
+Model Information:
+- EfficientNet-V2: High Accuracy (94%), Medium Latency.
+- ResNet50: Balanced Accuracy (92%), Low Latency.
+- MobileNetV2: Mobile Optimized (89% Accuracy), Ultra-Low Latency.
