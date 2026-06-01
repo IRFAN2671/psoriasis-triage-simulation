@@ -1,0 +1,13 @@
+# Python virtual environment aur cache files
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Large model weights aur data folders
+models/weights/
+data/
+
+# Streamlit aur system files
+.streamlit/
+.DS_Store
